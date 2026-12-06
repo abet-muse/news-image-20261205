@@ -7,10 +7,12 @@
 A one-page newspaper front page that sums up the world news of
 **Saturday, 5 December 2026** in a single 1024×1024 image: 23 stories,
 with a day-in-numbers strip, three illustrated lead stories, eight
-secondary cards, a 12-item briefs section, a DATE CHECK box that keeps
-other days' news out, and a HOW SURE confidence box. The image is
-160 KB, well under the 1 MiB limit, and needs no photograph — every
-illustration is drawn geometrically by the render script.
+secondary cards, a dotted world map whose numbered pins match the
+story numbers over a region-count strip, a 12-item briefs section, a
+DATE CHECK box that keeps other days' news out, and a HOW SURE
+confidence box. The image is 173 KB, well under the 1 MiB limit, and
+needs no photograph — every illustration is drawn geometrically by
+the render script.
 
 ## How it works
 
@@ -72,24 +74,26 @@ illustration is drawn geometrically by the render script.
 11. Gaza — an Israeli airstrike on a Gaza hospital kills six; winter
     flooding of tent camps brings a meningitis warning.
 
-## Briefs (12–23)
+## Briefs (12, 13, 16, 17, 21, 23–29)
 
 Saudi Arabia announces a military response to Houthi attacks and a
 Houthi missile hits a Saudi port pier; France and Britain denounce a
-fake Macron–Burnham call transcript spread by Moscow; a plane drops
-leaflets over Havana calling for transparent elections; Belgium's PM
-De Wever calls coalition budget talks for Monday (Reuters); Germany's
-AfD seeks its first state premier in Saxony-Anhalt (Reuters); at
-least 23 migrants, including four children, die off Tunisia; Mike
-Waltz is named White House press secretary from 1 January and
-Nvidia's Jensen Huang answered "I do not recall" over 250 times in
-closed testimony; Cognition raises over $3bn at a $78bn valuation and
-Alibaba open-sources Qwen4 with a 1m-token context; a rare FAA ground
-stop blamed on a copper-to-fibre upgrade disrupts US flights;
-Eurovision legend Ralph Siegel dies in Munich at 81; Japan scrambles
-jets after a Russian helicopter flight near the Senkaku islands;
+fake Macron–Burnham call transcript spread by Moscow; Germany's AfD
+seeks its first state premier in Saxony-Anhalt (Reuters); at least
+23 migrants, including four children, die as a boat sinks off
+Tunisia; a rare FAA ground stop blamed on a copper-to-fibre upgrade
+disrupts flights across the US; Japan scrambles jets after a Russian
+helicopter flies near the Senkaku islands, a first in a decade;
 Pakistan's PM Sharif offers to host US–Iran talks while Tehran holds
-firm on its Hormuz terms at Doha.
+firm on its Hormuz terms at Doha; China's coast guard water-cannons
+a Philippine vessel near a research ship in the South China Sea
+(Reuters); Indian Oil approves $1.8bn of projects, led by a green
+ammonia plant in Tamil Nadu (Reuters); Mercosur splits at Montevideo
+as Lula says Brazil will negotiate alone and Milei demands freedom
+(AP); stones and bottles are thrown at opposition leader Machado's
+convoy in Venezuela, no injuries (CNA); Ghana and South Africa top
+their pools in Morocco to close on a 2027 Women's World Cup place
+(Reuters).
 
 ## Date discipline
 
