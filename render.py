@@ -184,10 +184,13 @@ for i, (kick, col, ill, head, body) in enumerate(leads):
     d.rectangle([x, LY, x + LW, LY + LH], fill=CARD, outline=RULE, width=1)
     d.rectangle([x, LY, x + LW, LY + 20], fill=col)
     d.text((x + 8, LY + 4), kick, font=F(SANS_B, 11), fill=(255, 255, 255))
-    ill(x + 8, LY + 26, LW - 16, 56)
-    yy = text_block(d, x + 9, LY + 88, head, F(SANS_B, 15), LW - 18, 18,
-                    max_lines=2)
-    text_block(d, x + 9, yy + 3, body, F(SANS, 11), LW - 18, 14, max_lines=4)
+    ill(x + 8, LY + 26, LW - 16, 54)
+    hfont = F(SANS_B, 18)
+    hlines = len(wrap(d, head, hfont, LW - 18))
+    yy = text_block(d, x + 9, LY + 86, head, hfont, LW - 18, 20,
+                    max_lines=3)
+    text_block(d, x + 9, yy + 3, body, F(SANS, 11), LW - 18, 14,
+               max_lines=3 if hlines >= 3 else 4)
 
 # ---------------------------------------------------------------- secondary
 SY = LY + LH + 8
